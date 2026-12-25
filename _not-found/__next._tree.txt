@@ -1,4 +1,4 @@
-:HL["/sang-den/_next/static/chunks/0jwefaqjkbrre.css","style"]
+:HL["/sang-den/_next/static/chunks/0e2gbz4_4jy7c.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"oGZYY-3XRIg-kqAA-KwKA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"KKZ8AO8tgtEpxObQfoI4b","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
