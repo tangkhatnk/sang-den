@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+2:"/sang-den/_next/static/chunks/0_tqktpw_48d3.js"
+3:I[39756,["$2"],"default"]
+4:"/sang-den/_next/static/chunks/0mxglsluo8ek0.js"
+5:I[58298,["$2","$4"],"default"]
+6:I[37457,["$2"],"default"]
+7:"/sang-den/_next/static/chunks/40y9ndo8yism_.js"
+8:I[22016,["$2","$7"],""]
+f:I[97367,["$2"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$2"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$2"],"$15"]
+17:I[27201,["$2"],"IconMark"]
+:HL["/sang-den/_next/static/chunks/0-f7kwk8d3imm.css","style"]
+a:X
+d:X
+d:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"page max-w-2xl!","children":[["$","h1",null,{"children":"Không tìm thấy trang này"}],["$","p",null,{"className":"my-4 text-soft","children":"Mục bạn mở có thể đã bị xoá."}],["$","$L8",null,{"className":"btn","href":"/","children":"Về trang Môn học"}]]}],[["$","script","script-0",{"src":"/sang-den/_next/static/chunks/40y9ndo8yism_.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$a"}}]]
+b:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/sang-den/_next/static/chunks/0-f7kwk8d3imm.css","precedence":"next"}],["$","script","script-0",{"src":"/sang-den/_next/static/chunks/0_tqktpw_48d3.js","async":true}]],["$","html",null,{"lang":"vi","data-look":"poster","data-color":"cam","className":"_1o0YoG_variable yN4wuG_variable _09MtJW_variable EFn7sG_variable","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{let a=\"den\"===localStorage.getItem(\"look\")?\"den\":\"poster\",b=document.documentElement.dataset;b.look=a,b.color=localStorage.getItem(\"color\")||(\"den\"===a?\"toi\":\"cam\")}catch{}})()"}}],["$","$L3",null,{"parallelRouterKey":"children","error":"$5","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/sang-den/_next/static/chunks/0mxglsluo8ek0.js","async":true}]],"template":["$","$L6",null,{}],"notFound":[["$","main",null,{"className":"page max-w-2xl!","children":[["$","h1",null,{"children":"Không tìm thấy trang này"}],["$","p",null,{"className":"my-4 text-soft","children":"Mục bạn mở có thể đã bị xoá."}],["$","$L8",null,{"className":"btn","href":"/","children":"Về trang Môn học"}]]}],[]]}]]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#1c0d08"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sáng Đèn"}],["$","meta","1",{"name":"description","content":"Lịch học, bài tập, ghi chú và ôn tập của tôi"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/sang-den/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L17","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$a"}},"u":"$@19","b":"ihYDru0tkV3NdOP5C4PM9"}
+11:null
+a:300
+19:true
+a:C
+c:"$undefined"
+9:"$undefined"
+18:"$undefined"
+12:"$undefined"
