@@ -1,4 +1,4 @@
-:HL["/sang-den/_next/static/chunks/0dlpq6beutl14.css","style"]
+:HL["/sang-den/_next/static/chunks/438xe3fnaz4fr.css","style"]
 :HL["/sang-den/_next/static/media/1aa0075df79066e6-s.p.386o_ri1vb0yv.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/sang-den/_next/static/media/38a15c9a0b6aa5e1.p.2l41_ldkjomdb.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/sang-den/_next/static/media/49d2f8bdeba219c3.p.1mwuiyb8ak-kd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -8,4 +8,4 @@
 3:[["children",{"s":"games","h":96,"c":"$Q4"}]]
 2:[["children",{"s":"subjects","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(app)","h":96,"c":"$Q2"}]]
-0:{"b":"nqIS46xwz5QNaRzXljbQD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"8tMyhbGXjASGTsPbFhRM7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
