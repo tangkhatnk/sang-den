@@ -1,4 +1,4 @@
 :HL["/sang-den/_next/static/chunks/1fpag0t2h-4aq.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"MFWhOlNGd1yd4Xf2b5D5F","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"BzrOytQ6YHhijgwK6eTyR","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
