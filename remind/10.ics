@@ -7,12 +7,12 @@ DTSTAMP:20261228T000000Z
 DTSTART:20261228T100000
 DTEND:20261228T101000
 RRULE:FREQ=DAILY
-SUMMARY:Làm 5 câu Sáng Đèn
+SUMMARY:Làm 5 câu trên Sáng Đèn
 DESCRIPTION:https://tangkhatnk.github.io/sang-den/today/
 URL:https://tangkhatnk.github.io/sang-den/today/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Làm 5 câu Sáng Đèn
+DESCRIPTION:Làm 5 câu trên Sáng Đèn
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
